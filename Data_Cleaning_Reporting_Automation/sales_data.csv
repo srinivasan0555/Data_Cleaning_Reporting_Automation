@@ -1,0 +1,11 @@
+CustomerID,Name,Age,City,Sales
+101,Rahul,25,Chennai,1500
+102,Priya,28,Bangalore,2000
+103,Amit,,Hyderabad,1800
+104,Sneha,30,Chennai,2500
+105,Rahul,25,Chennai,1500
+106,Kiran,27,,2200
+107,Anjali,29,Mumbai,3000
+108,Ravi,31,Delhi,
+109,Meena,26,Pune,2100
+110,Vikram,30,Bangalore,2700
